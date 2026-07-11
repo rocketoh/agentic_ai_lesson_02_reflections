@@ -1,0 +1,39 @@
+{
+  "escala": {
+    "min": 1,
+    "max": 5,
+    "descripcion": "1 = muy deficiente, 5 = excelente"
+  },
+  "criterios": [
+    {
+      "id": "claridad_proposito",
+      "nombre": "Claridad del propósito",
+      "descripcion": "El objetivo del email es evidente desde el inicio y el lector entiende qué se le pide o comunica."
+    },
+    {
+      "id": "estructura_organizacion",
+      "nombre": "Estructura y organización",
+      "descripcion": "El email tiene saludo, cuerpo bien organizado en párrafos lógicos y cierre apropiado."
+    },
+    {
+      "id": "tono_profesional",
+      "nombre": "Tono profesional",
+      "descripcion": "El lenguaje es cortés, apropiado para el contexto y mantiene un registro profesional consistente."
+    },
+    {
+      "id": "gramatica_ortografia",
+      "nombre": "Gramática y ortografía",
+      "descripcion": "El texto está libre de errores gramaticales, ortográficos y de puntuación."
+    },
+    {
+      "id": "llamada_accion",
+      "nombre": "Llamada a acción",
+      "descripcion": "Queda claro qué se espera del destinatario y, si aplica, con qué plazo o siguiente paso."
+    },
+    {
+      "id": "completitud",
+      "nombre": "Completitud",
+      "descripcion": "El email incluye toda la información necesaria (contexto, detalles, datos de contacto) sin omisiones importantes."
+    }
+  ]
+}
